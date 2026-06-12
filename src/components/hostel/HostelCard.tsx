@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { MapPin, Star, Users, Wifi } from 'lucide-react';
-import { Hostel } from '@/types';
+import { Hostel, Amenity } from '@/types';
 import { formatPrice, getRatingColor, getRatingLabel } from '@/lib/utils';
 import { cn } from '@/lib/utils';
 
@@ -54,10 +54,9 @@ export default function HostelCard({ hostel }: HostelCardProps) {
         </div>
 
         <div className="flex items-center gap-3 text-xs text-gray-500 mb-4">
-          {hostel.amenities.slice(0, 3).map((a) => (
+          {hostel.amenities.slice(0, 3).map((a: Amenity) => (
             <span key={a} className="flex items-center gap-1">
               {a === 'WiFi' && <Wifi className="w-3 h-3" />}
-              {a === 'Dorm' && <Users className="w-3 h-3" />}
               {a}
             </span>
           ))}
