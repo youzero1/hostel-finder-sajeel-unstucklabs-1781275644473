@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { MapPin, Star, Users, Wifi } from 'lucide-react';
+import { MapPin, Star, Wifi } from 'lucide-react';
 import { Hostel, Amenity } from '@/types';
 import { formatPrice, getRatingColor, getRatingLabel } from '@/lib/utils';
 import { cn } from '@/lib/utils';

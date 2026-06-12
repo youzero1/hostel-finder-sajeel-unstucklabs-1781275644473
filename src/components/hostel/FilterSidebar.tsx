@@ -2,7 +2,6 @@ import { X, RotateCcw } from 'lucide-react';
 import { FilterState } from '@/hooks/useHostels';
 import { cities, allAmenities } from '@/lib/data';
 import { SortOption } from '@/types';
-import { cn } from '@/lib/utils';
 
 type FilterSidebarProps = {
   filters: FilterState;
